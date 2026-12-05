@@ -1,8 +1,24 @@
-.venv/
+# Python bytecode and environments
 __pycache__/
 *.py[cod]
+.venv/
+venv/
+env/
+
+# Test and coverage artifacts
 .pytest_cache/
-.DS_Store
+.coverage
+htmlcov/
+
+# Generated project artifacts
 models/*.joblib
 reports/*.json
 data/iris.csv
+
+# Local secrets and editor files
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
